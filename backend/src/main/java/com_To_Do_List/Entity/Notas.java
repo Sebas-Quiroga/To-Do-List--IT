@@ -15,6 +15,6 @@ public class Notas {
 
    private String titulo;
     private String descripcion;
-    private String completado;
+    private boolean completado;
 
 }
