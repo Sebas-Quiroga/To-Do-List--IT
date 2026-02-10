@@ -31,7 +31,6 @@ public class NotasService implements INotasService {
 
     @Override
     public Notas save(Notas notas) {
-        notas.setCompletado(false); ; // 0 = false
         return repository.save(notas);
     }
 
