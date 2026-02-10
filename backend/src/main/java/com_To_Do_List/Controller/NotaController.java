@@ -33,7 +33,6 @@ public class NotaController {
         return service.save(notas);
     }
 
-
     @PutMapping("/{id}")
     public void update(@RequestBody Notas notas, @PathVariable Long id) {
         service.update(notas, id);

@@ -45,6 +45,7 @@ public class NotasService implements INotasService {
             Notas notasUpdate = ps.get();
             notasUpdate.setTitulo(notas.getTitulo());
             notasUpdate.setDescripcion(notas.getDescripcion());
+            notasUpdate.setCompletado(notas.getCompletado());
 
             //Actualizar el objeto notas
             repository.save(notasUpdate);

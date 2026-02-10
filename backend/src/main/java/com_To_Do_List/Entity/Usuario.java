@@ -19,6 +19,4 @@ public class Usuario {
     private String nacionalidad;
     private String email;
     private String password;
-
-
 }

@@ -6,7 +6,7 @@ import lombok.Data;
 
 @Data
 @Entity
-@Table(name = "libro")
+@Table(name = "Nota")
 public class Notas {
 
     @Id
@@ -15,6 +15,5 @@ public class Notas {
 
    private String titulo;
     private String descripcion;
-    private String completado;
-
+    private Boolean completado;
 }
