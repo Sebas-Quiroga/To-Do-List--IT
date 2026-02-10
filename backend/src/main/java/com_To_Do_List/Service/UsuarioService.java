@@ -47,7 +47,6 @@ public class UsuarioService implements IUsuarioService {
             usuarioUpdate.setNombre(usuario.getNombre());
             usuarioUpdate.setApellido(usuario.getApellido());
             usuarioUpdate.setNacionalidad(usuario.getNacionalidad());
-            usuarioUpdate.setFechanacimiento(usuario.getFechanacimiento());
 
             //Actualizar el objeto usuario
             repository.save(usuarioUpdate);
