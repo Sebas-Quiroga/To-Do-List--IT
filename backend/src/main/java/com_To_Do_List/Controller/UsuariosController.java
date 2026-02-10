@@ -42,7 +42,7 @@ public class UsuariosController {
     public void delete(@PathVariable Long id) {
         service.delete(id);
     }
-    
+
     @GetMapping("/validar/{email}/{password}")
     public boolean getValidar(@PathVariable String email, @PathVariable String password){
         return service.getValidar(email, password);
